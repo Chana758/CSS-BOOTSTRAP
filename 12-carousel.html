@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carousel</title>
+    <!--a Link css Bootstrap -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css">
+    <!-- script baootstrap js -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Link icon bootstrap -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+</head>
+<body>
+    <div class="container" style="height: 80vh;"> <!--create this more-->
+    <div id="carouselExampleFade" class="carousel slide carousel-fade h-100" data-bs-ride="carousel">
+        <div class="carousel-inner h-100">
+            <div class="carousel-item active h-100">
+            <img src="https://i.pinimg.com/736x/b7/2d/73/b72d73c47f4d9b28a802943095adb466.jpg" class="d-block w-100 h-100 img-fluid object-fit-cover" alt="...">  <!--h-100 img-fluid object-fit-cover (more style)-->
+            </div>
+            <div class="carousel-item h-100">
+            <img src="https://i.pinimg.com/1200x/2f/b9/e7/2fb9e727fa912717d0c654fb096678e4.jpg" class="d-block w-100 h-100 img-fluid object-fit-cover" alt="...">
+            </div>
+            <div class="carousel-item h-100">
+            <img src="https://i.pinimg.com/736x/94/36/ae/9436ae78bcbd280a43d54bebbc4db59a.jpg" class="d-block w-100 h-100 img-fluid object-fit-cover" alt="...">
+            </div>
+            <div class="carousel-item h-100">
+            <img src="https://i.pinimg.com/736x/80/9f/37/809f3709bd3a5b106c60fa54d40531b1.jpg" class="d-block w-100 h-100 img-fluid object-fit-cover" alt="...">
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleFade" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleFade" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+    </div>
+</body>
+</html>
